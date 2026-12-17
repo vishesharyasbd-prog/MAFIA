@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match Mafia</title>
+
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1877364603292148');
+fbq('track','PageView');
+</script>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#050505;color:white;
+font-family:Arial,sans-serif;
+min-height:100vh;display:flex;
+align-items:center;justify-content:center;
+padding:15px;text-align:center
+}
+.box{
+width:100%;max-width:360px;
+background:#111;border:1px solid #292929;
+border-radius:18px;padding:30px 20px
+}
+.logo{
+width:75px;height:75px;border-radius:50%;
+background:white;color:black;
+display:flex;align-items:center;justify-content:center;
+font-size:27px;font-weight:900;margin:auto auto 17px
+}
+h1{font-size:29px;margin:0 0 10px}
+p{font-size:14px;color:#aaa;line-height:1.5}
+button{
+width:100%;padding:16px;
+background:white;color:black;
+border:0;border-radius:10px;
+font-size:17px;font-weight:900;
+margin-top:15px;cursor:pointer
+}
+small{display:block;color:#666;margin-top:18px}
+</style>
+</head>
+<body>
+
+<div class="box">
+<div class="logo">MM</div>
+<h1>MATCH MAFIA</h1>
+<p>Join Our Official Telegram Channel For Cricket Match Updates & Analysis.</p>
+
+<button onclick="
+if(typeof fbq==='function') fbq('track','Subscribe');
+this.disabled=true;
+this.innerText='PLEASE WAIT...';
+setTimeout(()=>location.href='https://t.me/+SdiITogn_eEzOTU1',500);
+">✈ SUBSCRIBE NOW</button>
+
+<small>© 2026 MATCH MAFIA</small>
+</div>
+
+</body>
+</html>
